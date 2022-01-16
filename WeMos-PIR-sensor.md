@@ -1,5 +1,7 @@
-`binary_sensor:`
-  `- platform: gpio`
-    `pin: D6`
-    `name: "PIR Sensor"`
-    `device_class: motion`
+The yaml code for my ESPHome WeMos (8266 D1 mini) and a connected PIR sensor to 5v, GND and pin D6 named PIR Sensor.
+
+binary_sensor:
+  - platform: gpio
+    pin: D6
+    name: "PIR Sensor"
+    device_class: motion
