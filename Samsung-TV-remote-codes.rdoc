@@ -96,18 +96,3 @@ player	forward	JgBGAJSVDzsQOhA6EBURFA8WERQSExA6EjgQOhAVEBUQFREUEBUQFREUEBUROREUE
 player	stop	JgBGAJSTEjgQOhE5EBYQFQ8VEBYQFRA6DzsPOxAVEBUPFg8WEBUQFRA6EDoRFBAVERQROg8VEDoRFBEUETkQOhE5EhMQOhAADQUAAA==
 If you are looking for a specific code that isn't in the table please open an issue and I will try to find it.
 
-About
-Broadlink Mini 3 Homeassistant Ir Codes for Samsung TV
-
-Resources
- Readme
-Stars
- 82 stars
-Watchers
- 11 watching
-Forks
- 17 forks
-Releases
-No releases published
-Packages
-No packages published
