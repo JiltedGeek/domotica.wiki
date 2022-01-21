@@ -1,10 +1,11 @@
 The yaml code for my ESPHome WeMos (8266 D1 mini) and a connected DHT11 sensor to 3.3v, GND and pin D4 named Living Room Temperature and Living Room Humidity with a refresh of 60 seconds.
 
  sensor:
-   - platform: dht
-     pin: D4
-     temperature:
-       name: "Living Room Temperature"
-     humidity:
-       name: "Living Room Humidity"
-     update_interval: 60s
+  - platform: dht
+    pin: D2
+    model: AM2302
+    temperature:
+      name: "Living Room Temperature"
+    humidity:
+      name: "Living Room Humidity"
+    update_interval: 60s
