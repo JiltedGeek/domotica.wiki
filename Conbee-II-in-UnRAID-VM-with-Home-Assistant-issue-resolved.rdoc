@@ -13,5 +13,5 @@ Replace <yourusbid> with your USB Device ID.
 
 Mine looked like this: ((*usb-dresden_elektronik_ingenieurtechnik_GmbH_ConBee_II_xxxxxxxxx-if00*))
 
-Where xxxxxxxxx is you serial number of your Conbee II USB device.
+Where xxxxxxxxx is your serialnumber of your Conbee II USB device, which you should not post in the Internet ;) 
 
