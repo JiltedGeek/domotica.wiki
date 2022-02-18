@@ -4,7 +4,9 @@ ESP8266 WeMos D1 Mini Pinout
 
 GPIO:
 
-[[|https://imgur.com/ulapD6J]]
+[[https://imgur.com/ulapD6J]]
+
+
 
 
 
