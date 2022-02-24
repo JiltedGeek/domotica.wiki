@@ -1,6 +1,5 @@
 
-
-https://www.atomic14.com/2020/09/12/esp32-audio-input.html
+https://github.com/atuline/WLED/releases/tag/v0.12.0
 
 Connecting a microphone to the ESP32 NodeMCU
 
