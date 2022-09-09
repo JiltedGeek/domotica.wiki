@@ -8,7 +8,8 @@ Install two add-ons:
 
 Configure Zigbee2MQTT as follows:
 
-![image](https://user-images.githubusercontent.com/36587955/189398488-9b081b1b-e671-4d5a-bcd6-5450daea6e5f.png)
+![image](https://user-images.githubusercontent.com/36587955/189398682-fb161b56-1619-400d-857e-d0407bd9eaf3.png)
+
 
 
 
